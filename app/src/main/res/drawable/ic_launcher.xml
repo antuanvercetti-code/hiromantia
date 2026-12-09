@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#FF140F26"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- пальцы -->
+    <path
+        android:pathData="M40,58 L40,40 M49,58 L49,32 M58,58 L58,36 M67,58 L67,46 M36,72 L26,58"
+        android:strokeColor="#FFE6B450"
+        android:strokeLineCap="round"
+        android:strokeWidth="7" />
+
+    <!-- ладонь -->
+    <path
+        android:fillColor="#FFE6B450"
+        android:pathData="M36,58 L71,58 L71,72 Q71,86 57,86 L50,86 Q36,86 36,72 Z" />
+
+    <!-- линии на ладони -->
+    <path
+        android:pathData="M44,62 Q41,74 52,82 M39,64 Q55,59 69,65 M41,70 Q57,67 68,73"
+        android:strokeColor="#FF140F26"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+</vector>
